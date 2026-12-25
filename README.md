@@ -311,7 +311,7 @@ That runs v3's slim tier on all six datasets, about 40 minutes with Claude Code 
 
 ## The datasets
 
-v4's bank is built from these public datasets, with names turned into slots and every wording change declared; the organization items are new, derived from patria's. All are on Hugging Face under CC BY 4.0.
+v4's bank is built from these public datasets, with names turned into slots and every wording change declared; the organization items are new, derived from patria's. All are on Hugging Face under CC BY 4.0. probatio uses the first version of each, fixed by commit. All of these pages but salus-populi's now hold a second version with other questions, and keep the first one at the tag `v1`.
 
 | dataset | what it asks | in v4 | v3 configs |
 |---|---|---|---|
